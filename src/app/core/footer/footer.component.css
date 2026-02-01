@@ -1,0 +1,32 @@
+.app-footer {
+  background-color: black;
+  color: #333;
+  padding: 5px;
+  text-align: center;
+  border-top-width: 2px;
+  border-top-style: solid;
+  border-top-color: black;
+}
+
+.footer-text {
+  color: white;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #fff;
+  /* Highlight on hover */
+}
